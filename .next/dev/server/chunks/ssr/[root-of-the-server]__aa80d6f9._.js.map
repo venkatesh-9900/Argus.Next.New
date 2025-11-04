@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 14, "column": 0}, "map": {"version":3,"sources":["file:///Users/venkateshcg/argus-next/app/page.jsx"],"sourcesContent":["export default function Home() {\n  return (\n    <main style={{ display:\"flex\", justifyContent:\"center\", alignItems:\"center\", height:\"100vh\", fontSize:\"32px\" }}>\n      ✅ Next.js Working — Ready to add UI  \n    </main>\n  );\n}\n"],"names":[],"mappings":";;;;;;AAAe,SAAS;IACtB,qBACE,8OAAC;QAAK,OAAO;YAAE,SAAQ;YAAQ,gBAAe;YAAU,YAAW;YAAU,QAAO;YAAS,UAAS;QAAO;kBAAG;;;;;;AAIpH","debugId":null}}]
+}
