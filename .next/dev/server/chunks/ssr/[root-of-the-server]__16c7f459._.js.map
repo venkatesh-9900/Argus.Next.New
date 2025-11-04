@@ -1,6 +1,0 @@
-{
-  "version": 3,
-  "sources": [],
-  "sections": [
-    {"offset": {"line": 10, "column": 0}, "map": {"version":3,"sources":["file:///Users/venkateshcg/argus-next/app/signup/page.jsx"],"sourcesContent":["\"use client\";\nimport Link from \"next/link\";\n\nexport default function SignupPage() {\n  return (\n    <div className=\"signup-wrapper\">\n      <div className=\"signup-box\">\n        <h2>Create your Argus account</h2>\n\n        <form className=\"signup-form\">\n          <input type=\"text\" placeholder=\"Full Name\" required />\n          <input type=\"email\" placeholder=\"Email Address\" required />\n          <input type=\"password\" placeholder=\"Password\" required />\n          <button type=\"submit\">Sign Up</button>\n        </form>\n\n        <Link href=\"/\" className=\"back-home\">← Back to Home</Link>\n      </div>\n    </div>\n  );\n}\n"],"names":[],"mappings":";;;;;AACA;AADA;;;AAGe,SAAS;IACtB,qBACE,8OAAC;QAAI,WAAU;kBACb,cAAA,8OAAC;YAAI,WAAU;;8BACb,8OAAC;8BAAG;;;;;;8BAEJ,8OAAC;oBAAK,WAAU;;sCACd,8OAAC;4BAAM,MAAK;4BAAO,aAAY;4BAAY,QAAQ;;;;;;sCACnD,8OAAC;4BAAM,MAAK;4BAAQ,aAAY;4BAAgB,QAAQ;;;;;;sCACxD,8OAAC;4BAAM,MAAK;4BAAW,aAAY;4BAAW,QAAQ;;;;;;sCACtD,8OAAC;4BAAO,MAAK;sCAAS;;;;;;;;;;;;8BAGxB,8OAAC,uKAAI;oBAAC,MAAK;oBAAI,WAAU;8BAAY;;;;;;;;;;;;;;;;;AAI7C","debugId":null}}]
-}

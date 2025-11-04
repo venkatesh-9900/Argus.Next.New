@@ -1,6 +1,0 @@
-{
-  "version": 3,
-  "sources": [],
-  "sections": [
-    {"offset": {"line": 14, "column": 0}, "map": {"version":3,"sources":["file:///Users/venkateshcg/argus-next/app/privacy/page.jsx"],"sourcesContent":["export default function PrivacyPage() {\n  return (\n    <section className=\"placeholder-section\">\n      <h1>Privacy Policy</h1>\n      <p>This is a placeholder for the Privacy Policy page content.</p>\n      <a href=\"/\" className=\"back-home-link\">← Back to Home</a>\n    </section>\n  );\n}\n"],"names":[],"mappings":";;;;;;AAAe,SAAS;IACtB,qBACE,8OAAC;QAAQ,WAAU;;0BACjB,8OAAC;0BAAG;;;;;;0BACJ,8OAAC;0BAAE;;;;;;0BACH,8OAAC;gBAAE,MAAK;gBAAI,WAAU;0BAAiB;;;;;;;;;;;;AAG7C","debugId":null}}]
-}
